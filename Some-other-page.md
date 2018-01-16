@@ -1,3 +1,3 @@
 test
 ***
-[[Link Text|WikiLink]]
+[[Link Text|Home]]
